@@ -1,16 +1,3 @@
----
-language:
-- en
-library_name: transformers
-pipeline_tag: text-generation
-tags:
-- llama
-- causal-lm
-- gqa
-- instruction-following
-- fine-tuned
-- yuna
----
 
 # YunaGPT-124M V1 Instruct
 
@@ -24,7 +11,14 @@ tags:
 
 > **Important:** This is a small experimental model, not a production assistant. It can follow simple instructions but frequently produces incorrect, confused, repetitive, or invented information.
 
+## 🤗 Model Hosting & Downloads
 
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-View%20Models-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/meadbee)
+
+The trained model weights, configuration files, technical documentation,
+and inference instructions are hosted on Hugging Face.
+
+**[View and download my published models on Hugging Face](https://huggingface.co/meadbee)**
 
 ## Overview
 
